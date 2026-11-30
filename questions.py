@@ -101,6 +101,21 @@ def delete_question(questions, exams, question_id):
         questions.remove(question)
 
 
+def check_editable(exams, results, question_id):
+    """Refuse to edit a question that students have already answered.
+
+    Their stored answers are positions in its options list, so changing
+    the options would break their results.
+    """
+    for exam in exams:
+        if question_id in exam["question_ids"]:
+            for attempt in results:
+                if attempt["exam_code"] == exam["code"]:
+                    raise ValueError(f"{question_id} is in exam {exam['code']}, which students "
+                                     "have already taken. Their results depend on it, so it "
+                                     "cannot be changed. Add a new question instead.")
+
+
 def find_question(questions, question_id):
     """Return the question with this ID, or None."""
     for question in questions:

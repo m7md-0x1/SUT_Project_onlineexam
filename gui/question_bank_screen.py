@@ -74,8 +74,14 @@ def show(app):
 
     def edit_selected():
         question_id = selected_id()
-        if question_id is not None:
-            open_editor(app, questions.find_question(bank, question_id))
+        if question_id is None:
+            return
+        try:
+            questions.check_editable(app["data"]["exams"], app["data"]["results"], question_id)
+        except ValueError as error:
+            widgets.alert(app, "Cannot edit", str(error), "warning")
+            return
+        open_editor(app, questions.find_question(bank, question_id))
 
     def delete_selected():
         question_id = selected_id()
