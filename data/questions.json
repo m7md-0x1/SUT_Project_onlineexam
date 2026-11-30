@@ -1,21 +1,6 @@
 [
   {
-    "id": "Q003",
-    "subject": "Python Basics",
-    "difficulty": "medium",
-    "type": "mcq",
-    "text": "What is the output of print(7 // 2)?",
-    "options": [
-      "3.5",
-      "3",
-      "4",
-      "2"
-    ],
-    "answer_index": 1,
-    "marks": 3
-  },
-  {
-    "id": "Q004",
+    "id": "Q001",
     "subject": "Python Basics",
     "difficulty": "easy",
     "type": "tf",
@@ -28,26 +13,41 @@
     "marks": 1
   },
   {
-    "id": "Q005",
+    "id": "Q002",
     "subject": "Python Basics",
     "difficulty": "easy",
     "type": "mcq",
-    "text": "Which call converts the string \"42\" to an integer?",
+    "text": "What type does input() return by default?",
     "options": [
-      "str(\"42\")",
-      "int(\"42\")",
-      "float(\"42\")",
-      "num(\"42\")"
+      "String",
+      "Integer",
+      "Float",
+      "Boolean"
     ],
-    "answer_index": 1,
+    "answer_index": 0,
     "marks": 2
   },
   {
-    "id": "Q006",
+    "id": "Q003",
     "subject": "Python Basics",
     "difficulty": "easy",
     "type": "mcq",
-    "text": "What does len(\"hello\") return?",
+    "text": "Which operator gives the remainder of a division?",
+    "options": [
+      "/",
+      "//",
+      "**",
+      "%"
+    ],
+    "answer_index": 3,
+    "marks": 2
+  },
+  {
+    "id": "Q004",
+    "subject": "Python Basics",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "What does  len(\"hello\")  return?",
     "options": [
       "4",
       "5",
@@ -58,144 +58,292 @@
     "marks": 2
   },
   {
+    "id": "Q005",
+    "subject": "Python Basics",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "Which call converts the string \"42\" to an integer?",
+    "options": [
+      "str(\"42\")",
+      "float(\"42\")",
+      "int(\"42\")",
+      "num(\"42\")"
+    ],
+    "answer_index": 2,
+    "marks": 2
+  },
+  {
+    "id": "Q006",
+    "subject": "Python Basics",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "Which symbol starts a comment in Python?",
+    "options": [
+      "//",
+      "--",
+      "/*",
+      "#"
+    ],
+    "answer_index": 3,
+    "marks": 2
+  },
+  {
     "id": "Q007",
     "subject": "Python Basics",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "type": "tf",
-    "text": "The expression 3 == 3.0 evaluates to False.",
+    "text": "In Python,  10 / 2  gives the integer 5.",
     "options": [
       "True",
       "False"
     ],
     "answer_index": 1,
-    "marks": 2
+    "marks": 1
   },
   {
     "id": "Q008",
-    "subject": "Control Flow",
+    "subject": "Python Basics",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "What is the output of  print(2 ** 3)?",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "5"
+    ],
+    "answer_index": 1,
+    "marks": 2
+  },
+  {
+    "id": "Q009",
+    "subject": "Python Basics",
     "difficulty": "medium",
     "type": "mcq",
-    "text": "How many times does the body of  for i in range(2, 8, 2):  run?",
+    "text": "What is the output of  print(7 // 2)?",
     "options": [
-      "3",
+      "3.5",
       "4",
-      "6",
-      "8"
+      "3",
+      "2"
+    ],
+    "answer_index": 2,
+    "marks": 3
+  },
+  {
+    "id": "Q010",
+    "subject": "Python Basics",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "What is the output of  print(\"ab\" * 3)?",
+    "options": [
+      "ab3",
+      "An error",
+      "aaabbb",
+      "ababab"
+    ],
+    "answer_index": 3,
+    "marks": 3
+  },
+  {
+    "id": "Q011",
+    "subject": "Python Basics",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "What is the output of  print(type(3.0))?",
+    "options": [
+      "<class 'float'>",
+      "<class 'int'>",
+      "<class 'str'>",
+      "<class 'double'>"
     ],
     "answer_index": 0,
     "marks": 3
   },
   {
-    "id": "Q009",
-    "subject": "Control Flow",
-    "difficulty": "easy",
-    "type": "mcq",
-    "text": "Which keyword leaves a loop immediately?",
-    "options": [
-      "continue",
-      "pass",
-      "break",
-      "return"
-    ],
-    "answer_index": 2,
-    "marks": 2
-  },
-  {
-    "id": "Q010",
-    "subject": "Control Flow",
-    "difficulty": "easy",
-    "type": "mcq",
-    "text": "Which keyword skips to the next loop iteration?",
-    "options": [
-      "break",
-      "continue",
-      "pass",
-      "skip"
-    ],
-    "answer_index": 1,
-    "marks": 2
-  },
-  {
-    "id": "Q011",
-    "subject": "Control Flow",
+    "id": "Q012",
+    "subject": "Python Basics",
     "difficulty": "medium",
     "type": "mcq",
-    "text": "x = 5.  if x > 3 and x < 5 prints A,  elif x == 5 prints B,  else prints C.  What is printed?",
+    "text": "What is the output of  print(10 % 3 + 2)?",
     "options": [
-      "A",
-      "B",
-      "C",
-      "Nothing"
-    ],
-    "answer_index": 1,
-    "marks": 3
-  },
-  {
-    "id": "Q015",
-    "subject": "Data Structures",
-    "difficulty": "medium",
-    "type": "mcq",
-    "text": "Which of these cannot be changed after it is created?",
-    "options": [
-      "list",
-      "dictionary",
-      "tuple",
-      "set"
-    ],
-    "answer_index": 2,
-    "marks": 3
-  },
-  {
-    "id": "Q016",
-    "subject": "Data Structures",
-    "difficulty": "medium",
-    "type": "mcq",
-    "text": "What does [1, 2, 3][-1] return?",
-    "options": [
-      "1",
       "3",
-      "-1",
+      "5",
+      "1",
+      "4"
+    ],
+    "answer_index": 0,
+    "marks": 3
+  },
+  {
+    "id": "Q013",
+    "subject": "Python Basics",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "What is the output of  print(\"Python\"[1])?",
+    "options": [
+      "P",
+      "y",
+      "t",
       "An error"
     ],
     "answer_index": 1,
     "marks": 3
   },
   {
-    "id": "Q017",
-    "subject": "Data Structures",
+    "id": "Q014",
+    "subject": "Python Basics",
+    "difficulty": "medium",
+    "type": "tf",
+    "text": "The expression  5 == 5.0  is True in Python.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0,
+    "marks": 2
+  },
+  {
+    "id": "Q015",
+    "subject": "Python Basics",
     "difficulty": "medium",
     "type": "mcq",
-    "text": "What happens when you add a value that is already in a set?",
+    "text": "Which of these is NOT a valid variable name?",
     "options": [
-      "It is stored twice",
-      "It raises an error",
-      "Nothing - it is ignored",
-      "It replaces the old one"
+      "my_var",
+      "_count",
+      "2nd_value",
+      "value2"
     ],
     "answer_index": 2,
     "marks": 3
   },
   {
-    "id": "Q018",
-    "subject": "Data Structures",
-    "difficulty": "easy",
+    "id": "Q016",
+    "subject": "Python Basics",
+    "difficulty": "hard",
     "type": "mcq",
-    "text": "Which method adds one item to the end of a list?",
+    "text": "What is the output of  print(\"Python\"[-3:])?",
     "options": [
-      "add()",
-      "append()",
-      "push()",
-      "put()"
+      "hon",
+      "Pyt",
+      "tho",
+      "noh"
+    ],
+    "answer_index": 0,
+    "marks": 4
+  },
+  {
+    "id": "Q017",
+    "subject": "Python Basics",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "What is the output of  print(int(\"7\") + float(\"2.5\"))?",
+    "options": [
+      "9.5",
+      "72.5",
+      "9",
+      "An error"
+    ],
+    "answer_index": 0,
+    "marks": 4
+  },
+  {
+    "id": "Q018",
+    "subject": "Python Basics",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "What is the output of  print(-7 // 2)?",
+    "options": [
+      "-3",
+      "-4",
+      "-3.5",
+      "3"
     ],
     "answer_index": 1,
-    "marks": 2
+    "marks": 4
   },
   {
     "id": "Q019",
-    "subject": "Data Structures",
+    "subject": "Python Basics",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "What is the output of  print(bool(\"False\"))?",
+    "options": [
+      "False",
+      "None",
+      "An error",
+      "True"
+    ],
+    "answer_index": 3,
+    "marks": 4
+  },
+  {
+    "id": "Q020",
+    "subject": "Python Basics",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "What is the output of  print(3 * \"2\" + \"1\")?",
+    "options": [
+      "7",
+      "2221",
+      "61",
+      "An error"
+    ],
+    "answer_index": 1,
+    "marks": 4
+  },
+  {
+    "id": "Q021",
+    "subject": "Control Flow",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "Which keyword checks another condition after an if?",
+    "options": [
+      "else if",
+      "then",
+      "elseif",
+      "elif"
+    ],
+    "answer_index": 3,
+    "marks": 2
+  },
+  {
+    "id": "Q022",
+    "subject": "Control Flow",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "Which keyword leaves a loop immediately?",
+    "options": [
+      "stop",
+      "exit",
+      "break",
+      "continue"
+    ],
+    "answer_index": 2,
+    "marks": 2
+  },
+  {
+    "id": "Q023",
+    "subject": "Control Flow",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "Which numbers does  range(5)  produce?",
+    "options": [
+      "1 to 5",
+      "0 to 5",
+      "0 to 4",
+      "1 to 4"
+    ],
+    "answer_index": 2,
+    "marks": 2
+  },
+  {
+    "id": "Q024",
+    "subject": "Control Flow",
     "difficulty": "easy",
     "type": "tf",
-    "text": "Dictionary keys must be unique.",
+    "text": "A while loop keeps running as long as its condition is True.",
     "options": [
       "True",
       "False"
@@ -204,71 +352,129 @@
     "marks": 1
   },
   {
-    "id": "Q020",
-    "subject": "Data Structures",
-    "difficulty": "hard",
-    "type": "mcq",
-    "text": "What is len({\"a\": 1, \"b\": 2})?",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "4"
-    ],
-    "answer_index": 1,
-    "marks": 3
-  },
-  {
-    "id": "Q021",
-    "subject": "Files & JSON",
+    "id": "Q025",
+    "subject": "Control Flow",
     "difficulty": "easy",
     "type": "mcq",
-    "text": "Which module reads and writes JSON in Python?",
+    "text": "Which keyword skips the rest of the current loop iteration?",
     "options": [
-      "csv",
-      "json",
-      "os",
-      "pickle"
+      "continue",
+      "pass",
+      "break",
+      "skip"
+    ],
+    "answer_index": 0,
+    "marks": 2
+  },
+  {
+    "id": "Q026",
+    "subject": "Control Flow",
+    "difficulty": "easy",
+    "type": "tf",
+    "text": "Python uses indentation to mark the body of an if statement.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0,
+    "marks": 1
+  },
+  {
+    "id": "Q027",
+    "subject": "Control Flow",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "How many times does the body of  for i in range(3):  run?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "Forever"
     ],
     "answer_index": 1,
     "marks": 2
   },
   {
-    "id": "Q022",
-    "subject": "Files & JSON",
-    "difficulty": "medium",
+    "id": "Q028",
+    "subject": "Control Flow",
+    "difficulty": "easy",
     "type": "mcq",
-    "text": "Which open() mode replaces the whole file?",
+    "text": "Which operator means \"not equal to\"?",
     "options": [
-      "\"r\"",
-      "\"a\"",
-      "\"w\"",
-      "\"x\""
+      "!=",
+      "<>",
+      "=!",
+      "=/="
     ],
-    "answer_index": 2,
-    "marks": 3
+    "answer_index": 0,
+    "marks": 2
   },
   {
-    "id": "Q023",
-    "subject": "Files & JSON",
+    "id": "Q029",
+    "subject": "Control Flow",
     "difficulty": "medium",
     "type": "mcq",
-    "text": "A file contains a JSON array. What does json.load() return?",
+    "text": "What is printed by  for i in range(1, 4): print(i, end=\"\")?",
     "options": [
-      "A string",
-      "A list",
-      "A tuple",
-      "A set"
+      "0123",
+      "123",
+      "1234",
+      "234"
     ],
     "answer_index": 1,
     "marks": 3
   },
   {
-    "id": "Q024",
-    "subject": "Files & JSON",
-    "difficulty": "easy",
+    "id": "Q030",
+    "subject": "Control Flow",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "x = 7.  What does  print(\"big\" if x > 5 else \"small\")  show?",
+    "options": [
+      "big",
+      "small",
+      "True",
+      "An error"
+    ],
+    "answer_index": 0,
+    "marks": 3
+  },
+  {
+    "id": "Q031",
+    "subject": "Control Flow",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "Which numbers does  range(2, 10, 3)  produce?",
+    "options": [
+      "2, 5, 8",
+      "2, 5, 8, 11",
+      "3, 6, 9",
+      "2, 4, 6, 8"
+    ],
+    "answer_index": 0,
+    "marks": 3
+  },
+  {
+    "id": "Q032",
+    "subject": "Control Flow",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "n = 0.  Then  while n < 10: n += 3  runs.  What is n at the end?",
+    "options": [
+      "9",
+      "10",
+      "12",
+      "3"
+    ],
+    "answer_index": 2,
+    "marks": 3
+  },
+  {
+    "id": "Q033",
+    "subject": "Control Flow",
+    "difficulty": "medium",
     "type": "tf",
-    "text": "A  with open(...)  block closes the file automatically.",
+    "text": "The pass statement does nothing; it is only a placeholder.",
     "options": [
       "True",
       "False"
@@ -277,11 +483,777 @@
     "marks": 2
   },
   {
-    "id": "Q025",
+    "id": "Q034",
+    "subject": "Control Flow",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "What is printed by  for c in \"abc\": print(c.upper(), end=\"\")?",
+    "options": [
+      "abc",
+      "An error",
+      "A B C",
+      "ABC"
+    ],
+    "answer_index": 3,
+    "marks": 3
+  },
+  {
+    "id": "Q035",
+    "subject": "Control Flow",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "x = 15.  Which condition is True?",
+    "options": [
+      "x > 10 and x < 12",
+      "x < 10 or x > 20",
+      "not x > 10",
+      "x % 5 == 0"
+    ],
+    "answer_index": 3,
+    "marks": 3
+  },
+  {
+    "id": "Q036",
+    "subject": "Control Flow",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "A loop over range(5) prints each i with no spaces, but breaks as soon as i equals 3.  What is printed?",
+    "options": [
+      "012",
+      "0123",
+      "01234",
+      "0124"
+    ],
+    "answer_index": 0,
+    "marks": 4
+  },
+  {
+    "id": "Q037",
+    "subject": "Control Flow",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "A loop over range(6) uses continue to skip every even i and prints the rest with no spaces.  What is printed?",
+    "options": [
+      "024",
+      "135",
+      "12345",
+      "0246"
+    ],
+    "answer_index": 1,
+    "marks": 4
+  },
+  {
+    "id": "Q038",
+    "subject": "Control Flow",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "How many times is \"hi\" printed by two nested loops: the outer over range(3), the inner over range(2)?",
+    "options": [
+      "5",
+      "2",
+      "3",
+      "6"
+    ],
+    "answer_index": 3,
+    "marks": 4
+  },
+  {
+    "id": "Q039",
+    "subject": "Control Flow",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "total starts at 0.  A loop adds every i in range(1, 6) to total.  What is total at the end?",
+    "options": [
+      "15",
+      "10",
+      "21",
+      "5"
+    ],
+    "answer_index": 0,
+    "marks": 4
+  },
+  {
+    "id": "Q040",
+    "subject": "Control Flow",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "x = 0.  What does  print(x > 0 or x == 0 and not x)  show?",
+    "options": [
+      "True",
+      "False",
+      "0",
+      "An error"
+    ],
+    "answer_index": 0,
+    "marks": 4
+  },
+  {
+    "id": "Q041",
+    "subject": "Functions",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "Which keyword defines a function?",
+    "options": [
+      "def",
+      "func",
+      "function",
+      "define"
+    ],
+    "answer_index": 0,
+    "marks": 2
+  },
+  {
+    "id": "Q042",
+    "subject": "Functions",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "Which keyword sends a value back from a function?",
+    "options": [
+      "return",
+      "send",
+      "give",
+      "output"
+    ],
+    "answer_index": 0,
+    "marks": 2
+  },
+  {
+    "id": "Q043",
+    "subject": "Functions",
+    "difficulty": "easy",
+    "type": "tf",
+    "text": "A function can be called many times after it is defined.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0,
+    "marks": 1
+  },
+  {
+    "id": "Q044",
+    "subject": "Functions",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "What does a function return if it has no return statement?",
+    "options": [
+      "0",
+      "An empty string",
+      "None",
+      "False"
+    ],
+    "answer_index": 2,
+    "marks": 2
+  },
+  {
+    "id": "Q045",
+    "subject": "Functions",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "In  def greet(name):  what is name called?",
+    "options": [
+      "A return value",
+      "A parameter",
+      "A module",
+      "A loop variable"
+    ],
+    "answer_index": 1,
+    "marks": 2
+  },
+  {
+    "id": "Q046",
+    "subject": "Functions",
+    "difficulty": "easy",
+    "type": "tf",
+    "text": "A variable created inside a function can be used anywhere in the program.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 1,
+    "marks": 1
+  },
+  {
+    "id": "Q047",
+    "subject": "Functions",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "def add(a, b=2): return a + b.  What does  add(3)  return?",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "An error"
+    ],
+    "answer_index": 0,
+    "marks": 3
+  },
+  {
+    "id": "Q048",
+    "subject": "Functions",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "def f(x): return x * 2.  What does  f(f(3))  return?",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "36"
+    ],
+    "answer_index": 2,
+    "marks": 3
+  },
+  {
+    "id": "Q049",
+    "subject": "Functions",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "Which built-in function returns the largest item?",
+    "options": [
+      "big()",
+      "top()",
+      "max()",
+      "largest()"
+    ],
+    "answer_index": 2,
+    "marks": 3
+  },
+  {
+    "id": "Q050",
+    "subject": "Functions",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "def show(): print(\"hi\").  What does  print(show())  display?",
+    "options": [
+      "hi",
+      "hi, then None",
+      "None",
+      "An error"
+    ],
+    "answer_index": 1,
+    "marks": 3
+  },
+  {
+    "id": "Q051",
+    "subject": "Functions",
+    "difficulty": "medium",
+    "type": "tf",
+    "text": "A function can return two values at once, e.g.  return a, b",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0,
+    "marks": 2
+  },
+  {
+    "id": "Q052",
+    "subject": "Functions",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "def f(n): return 1 if n <= 1 else n * f(n - 1).  What does  f(4)  return?",
+    "options": [
+      "4",
+      "10",
+      "24",
+      "16"
+    ],
+    "answer_index": 2,
+    "marks": 4
+  },
+  {
+    "id": "Q053",
+    "subject": "Functions",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "x = 5.  def change(): x = 10.  After change() runs, what is the global x?",
+    "options": [
+      "10",
+      "An error",
+      "None",
+      "5"
+    ],
+    "answer_index": 3,
+    "marks": 4
+  },
+  {
+    "id": "Q054",
+    "subject": "Functions",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "def f(a, *rest): return len(rest).  What does  f(1, 2, 3)  return?",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "answer_index": 1,
+    "marks": 4
+  },
+  {
+    "id": "Q055",
+    "subject": "Functions",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "For  def f(a, b):  which call passes b by keyword correctly?",
+    "options": [
+      "f(1, 2)",
+      "f(b=2, 1)",
+      "f(1, b=2)",
+      "f(a, b)"
+    ],
+    "answer_index": 2,
+    "marks": 4
+  },
+  {
+    "id": "Q056",
+    "subject": "Data Structures",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "Which brackets create a list?",
+    "options": [
+      "( )",
+      "< >",
+      "{ }",
+      "[ ]"
+    ],
+    "answer_index": 3,
+    "marks": 2
+  },
+  {
+    "id": "Q057",
+    "subject": "Data Structures",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "What is the index of the first item in a list?",
+    "options": [
+      "1",
+      "It depends",
+      "-1",
+      "0"
+    ],
+    "answer_index": 3,
+    "marks": 2
+  },
+  {
+    "id": "Q058",
+    "subject": "Data Structures",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "Which method adds one item to the end of a list?",
+    "options": [
+      "add()",
+      "push()",
+      "append()",
+      "put()"
+    ],
+    "answer_index": 2,
+    "marks": 2
+  },
+  {
+    "id": "Q059",
+    "subject": "Data Structures",
+    "difficulty": "easy",
+    "type": "tf",
+    "text": "A tuple can be changed after it is created.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 1,
+    "marks": 1
+  },
+  {
+    "id": "Q060",
+    "subject": "Data Structures",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "How do you get the value stored under the key \"name\" in dictionary d?",
+    "options": [
+      "d.name",
+      "d[\"name\"]",
+      "d(name)",
+      "d->name"
+    ],
+    "answer_index": 1,
+    "marks": 2
+  },
+  {
+    "id": "Q061",
+    "subject": "Data Structures",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "What does  len([4, 8, 15])  return?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "27"
+    ],
+    "answer_index": 0,
+    "marks": 2
+  },
+  {
+    "id": "Q062",
+    "subject": "Data Structures",
+    "difficulty": "easy",
+    "type": "tf",
+    "text": "A set can store the same value twice.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 1,
+    "marks": 1
+  },
+  {
+    "id": "Q063",
+    "subject": "Data Structures",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "Which data type stores key-value pairs?",
+    "options": [
+      "list",
+      "tuple",
+      "dictionary",
+      "string"
+    ],
+    "answer_index": 2,
+    "marks": 2
+  },
+  {
+    "id": "Q064",
+    "subject": "Data Structures",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "nums = [10, 20, 30, 40].  What is  nums[1:3]?",
+    "options": [
+      "[10, 20]",
+      "[20, 30]",
+      "[20, 30, 40]",
+      "[10, 20, 30]"
+    ],
+    "answer_index": 1,
+    "marks": 3
+  },
+  {
+    "id": "Q065",
+    "subject": "Data Structures",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "nums = [3, 1, 2].  After  nums.sort()  what is nums?",
+    "options": [
+      "[3, 1, 2]",
+      "None",
+      "[3, 2, 1]",
+      "[1, 2, 3]"
+    ],
+    "answer_index": 3,
+    "marks": 3
+  },
+  {
+    "id": "Q066",
+    "subject": "Data Structures",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "What is  len({1, 2, 2, 3, 3, 3})?",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer_index": 1,
+    "marks": 3
+  },
+  {
+    "id": "Q067",
+    "subject": "Data Structures",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "d = {\"a\": 1, \"b\": 2}.  What does  d.get(\"c\", 0)  return?",
+    "options": [
+      "None",
+      "An error",
+      "0",
+      "2"
+    ],
+    "answer_index": 2,
+    "marks": 3
+  },
+  {
+    "id": "Q068",
+    "subject": "Data Structures",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "What is  [1, 2] + [3]?",
+    "options": [
+      "[1, 2, 3]",
+      "[4, 2]",
+      "[[1, 2], 3]",
+      "An error"
+    ],
+    "answer_index": 0,
+    "marks": 3
+  },
+  {
+    "id": "Q069",
+    "subject": "Data Structures",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "Which method removes and returns the last item of a list?",
+    "options": [
+      "remove()",
+      "last()",
+      "delete()",
+      "pop()"
+    ],
+    "answer_index": 3,
+    "marks": 3
+  },
+  {
+    "id": "Q070",
+    "subject": "Data Structures",
+    "difficulty": "medium",
+    "type": "tf",
+    "text": "Dictionary keys must be unique.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0,
+    "marks": 2
+  },
+  {
+    "id": "Q071",
+    "subject": "Data Structures",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "What is  [x * x for x in range(4)]?",
+    "options": [
+      "[1, 4, 9, 16]",
+      "[0, 1, 2, 3]",
+      "[0, 2, 4, 6]",
+      "[0, 1, 4, 9]"
+    ],
+    "answer_index": 3,
+    "marks": 4
+  },
+  {
+    "id": "Q072",
+    "subject": "Data Structures",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "a = [1, 2].  b = a.  b.append(3).  What is a now?",
+    "options": [
+      "[1, 2]",
+      "[1, 2, 3]",
+      "[3]",
+      "An error"
+    ],
+    "answer_index": 1,
+    "marks": 4
+  },
+  {
+    "id": "Q073",
+    "subject": "Data Structures",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "What is  {1, 2, 3} & {2, 3, 4}?",
+    "options": [
+      "{2, 3}",
+      "{1, 2, 3, 4}",
+      "{1, 4}",
+      "{}"
+    ],
+    "answer_index": 0,
+    "marks": 4
+  },
+  {
+    "id": "Q074",
+    "subject": "Data Structures",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "m = [[1, 2], [3, 4]].  What is  m[1][0]?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer_index": 2,
+    "marks": 4
+  },
+  {
+    "id": "Q075",
+    "subject": "Data Structures",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "d = {\"x\": 1}.  Then  d[\"x\"] += 5  and  d[\"y\"] = 2.  What are len(d) and d[\"x\"]?",
+    "options": [
+      "1 and 6",
+      "2 and 6",
+      "2 and 1",
+      "2 and 5"
+    ],
+    "answer_index": 1,
+    "marks": 4
+  },
+  {
+    "id": "Q076",
+    "subject": "Files & Exceptions",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "Which open() mode opens a file for reading?",
+    "options": [
+      "\"w\"",
+      "\"x\"",
+      "\"a\"",
+      "\"r\""
+    ],
+    "answer_index": 3,
+    "marks": 2
+  },
+  {
+    "id": "Q077",
+    "subject": "Files & Exceptions",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "Which keyword catches an error raised inside a try block?",
+    "options": [
+      "catch",
+      "except",
+      "rescue",
+      "handle"
+    ],
+    "answer_index": 1,
+    "marks": 2
+  },
+  {
+    "id": "Q078",
+    "subject": "Files & Exceptions",
+    "difficulty": "easy",
+    "type": "tf",
+    "text": "Opening a file with mode \"w\" erases what was in it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0,
+    "marks": 1
+  },
+  {
+    "id": "Q079",
+    "subject": "Files & Exceptions",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "Which error does  int(\"abc\")  raise?",
+    "options": [
+      "TypeError",
+      "IndexError",
+      "NameError",
+      "ValueError"
+    ],
+    "answer_index": 3,
+    "marks": 2
+  },
+  {
+    "id": "Q080",
+    "subject": "Files & Exceptions",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "Which open() mode adds text to the end of a file without erasing it?",
+    "options": [
+      "\"r\"",
+      "\"w\"",
+      "\"a\"",
+      "\"e\""
+    ],
+    "answer_index": 2,
+    "marks": 3
+  },
+  {
+    "id": "Q081",
+    "subject": "Files & Exceptions",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "Why write  with open(\"data.txt\") as f:  instead of plain open()?",
+    "options": [
+      "It reads faster",
+      "It encrypts the file",
+      "It makes a backup",
+      "It closes the file automatically"
+    ],
+    "answer_index": 3,
+    "marks": 3
+  },
+  {
+    "id": "Q082",
+    "subject": "Files & Exceptions",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "Which error does  [1, 2, 3][5]  raise?",
+    "options": [
+      "KeyError",
+      "ValueError",
+      "IndexError",
+      "TypeError"
+    ],
+    "answer_index": 2,
+    "marks": 3
+  },
+  {
+    "id": "Q083",
+    "subject": "Files & Exceptions",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "In  try / except / finally,  when does the finally block run?",
+    "options": [
+      "Only if there is an error",
+      "Only if there is no error",
+      "Always",
+      "Never"
+    ],
+    "answer_index": 2,
+    "marks": 4
+  },
+  {
+    "id": "Q084",
+    "subject": "Files & Exceptions",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "Which function writes a Python list to an open file as JSON?",
+    "options": [
+      "json.load",
+      "json.dump",
+      "json.read",
+      "json.write"
+    ],
+    "answer_index": 1,
+    "marks": 4
+  },
+  {
+    "id": "Q085",
+    "subject": "Files & Exceptions",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "try runs  print(1 / 0)  and  except ZeroDivisionError  runs  print(\"oops\").  What is printed?",
+    "options": [
+      "oops",
+      "0",
+      "An error message",
+      "inf"
+    ],
+    "answer_index": 0,
+    "marks": 4
+  },
+  {
+    "id": "Q086",
     "subject": "Computer Fundamentals",
     "difficulty": "easy",
     "type": "mcq",
-    "text": "Which component executes program instructions?",
+    "text": "Which component carries out program instructions?",
     "options": [
       "RAM",
       "CPU",
@@ -292,65 +1264,7 @@
     "marks": 2
   },
   {
-    "id": "Q026",
-    "subject": "Computer Fundamentals",
-    "difficulty": "easy",
-    "type": "mcq",
-    "text": "How many bits are in one byte?",
-    "options": [
-      "4",
-      "8",
-      "16",
-      "32"
-    ],
-    "answer_index": 1,
-    "marks": 1
-  },
-  {
-    "id": "Q027",
-    "subject": "Computer Fundamentals",
-    "difficulty": "medium",
-    "type": "mcq",
-    "text": "What is the binary number 1010 in decimal?",
-    "options": [
-      "8",
-      "10",
-      "12",
-      "5"
-    ],
-    "answer_index": 1,
-    "marks": 3
-  },
-  {
-    "id": "Q028",
-    "subject": "Computer Fundamentals",
-    "difficulty": "easy",
-    "type": "mcq",
-    "text": "Which memory loses its contents when the power is off?",
-    "options": [
-      "ROM",
-      "Hard disk",
-      "RAM",
-      "SSD"
-    ],
-    "answer_index": 2,
-    "marks": 2
-  },
-  {
-    "id": "Q029",
-    "subject": "Computer Fundamentals",
-    "difficulty": "hard",
-    "type": "tf",
-    "text": "An interpreter translates and runs a program one statement at a time.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer_index": 0,
-    "marks": 2
-  },
-  {
-    "id": "Q030",
+    "id": "Q087",
     "subject": "Computer Fundamentals",
     "difficulty": "easy",
     "type": "mcq",
@@ -362,6 +1276,195 @@
       "Monitor"
     ],
     "answer_index": 2,
+    "marks": 2
+  },
+  {
+    "id": "Q088",
+    "subject": "Computer Fundamentals",
+    "difficulty": "easy",
+    "type": "tf",
+    "text": "RAM keeps its contents when the power is turned off.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 1,
     "marks": 1
+  },
+  {
+    "id": "Q089",
+    "subject": "Computer Fundamentals",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "How many bits are in one byte?",
+    "options": [
+      "4",
+      "32",
+      "16",
+      "8"
+    ],
+    "answer_index": 3,
+    "marks": 2
+  },
+  {
+    "id": "Q090",
+    "subject": "Computer Fundamentals",
+    "difficulty": "easy",
+    "type": "mcq",
+    "text": "Which of these is an operating system?",
+    "options": [
+      "Python",
+      "Windows",
+      "Chrome",
+      "Excel"
+    ],
+    "answer_index": 1,
+    "marks": 2
+  },
+  {
+    "id": "Q091",
+    "subject": "Computer Fundamentals",
+    "difficulty": "easy",
+    "type": "tf",
+    "text": "Compilers and interpreters both translate code so the computer can run it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0,
+    "marks": 1
+  },
+  {
+    "id": "Q092",
+    "subject": "Computer Fundamentals",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "What is the binary number 1011 in decimal?",
+    "options": [
+      "9",
+      "10",
+      "13",
+      "11"
+    ],
+    "answer_index": 3,
+    "marks": 3
+  },
+  {
+    "id": "Q093",
+    "subject": "Computer Fundamentals",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "What is the decimal number 6 in binary?",
+    "options": [
+      "110",
+      "101",
+      "111",
+      "011"
+    ],
+    "answer_index": 0,
+    "marks": 3
+  },
+  {
+    "id": "Q094",
+    "subject": "Computer Fundamentals",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "Which of these is the fastest storage?",
+    "options": [
+      "Hard disk",
+      "SSD",
+      "CPU cache",
+      "USB flash drive"
+    ],
+    "answer_index": 2,
+    "marks": 3
+  },
+  {
+    "id": "Q095",
+    "subject": "Computer Fundamentals",
+    "difficulty": "medium",
+    "type": "mcq",
+    "text": "What does an IP address identify?",
+    "options": [
+      "A program on a computer",
+      "A user's password",
+      "A file on a disk",
+      "A device on a network"
+    ],
+    "answer_index": 3,
+    "marks": 3
+  },
+  {
+    "id": "Q096",
+    "subject": "Computer Fundamentals",
+    "difficulty": "medium",
+    "type": "tf",
+    "text": "Python is an interpreted language.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer_index": 0,
+    "marks": 2
+  },
+  {
+    "id": "Q097",
+    "subject": "Computer Fundamentals",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "How many different values can 8 bits represent?",
+    "options": [
+      "8",
+      "128",
+      "255",
+      "256"
+    ],
+    "answer_index": 3,
+    "marks": 4
+  },
+  {
+    "id": "Q098",
+    "subject": "Computer Fundamentals",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "What is the hexadecimal number 1F in decimal?",
+    "options": [
+      "31",
+      "15",
+      "25",
+      "16"
+    ],
+    "answer_index": 0,
+    "marks": 4
+  },
+  {
+    "id": "Q099",
+    "subject": "Computer Fundamentals",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "How many bytes are in 1 KiB (a binary kilobyte)?",
+    "options": [
+      "1000",
+      "1024",
+      "512",
+      "2048"
+    ],
+    "answer_index": 1,
+    "marks": 4
+  },
+  {
+    "id": "Q100",
+    "subject": "Computer Fundamentals",
+    "difficulty": "hard",
+    "type": "mcq",
+    "text": "Which step comes first when the CPU runs an instruction?",
+    "options": [
+      "Execute",
+      "Decode",
+      "Fetch",
+      "Store"
+    ],
+    "answer_index": 2,
+    "marks": 4
   }
 ]

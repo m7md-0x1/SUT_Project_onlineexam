@@ -1,29 +1,136 @@
 [
   {
     "code": "EX001",
-    "title": "Python Basics",
+    "title": "Python Basics Quiz",
     "subject": "Python Basics",
-    "duration_min": 10,
+    "duration_min": 15,
     "question_ids": [
-      "Q007",
-      "Q005",
-      "Q006",
+      "Q001",
+      "Q002",
       "Q003",
-      "Q004"
+      "Q008",
+      "Q009",
+      "Q010",
+      "Q012",
+      "Q013",
+      "Q016",
+      "Q018"
     ],
     "pass_mark": 60
   },
   {
     "code": "EX002",
-    "title": "Python lvl1 test",
-    "subject": "Python Basics",
+    "title": "Control Flow Test",
+    "subject": "Control Flow",
+    "duration_min": 15,
+    "question_ids": [
+      "Q021",
+      "Q022",
+      "Q023",
+      "Q027",
+      "Q029",
+      "Q030",
+      "Q031",
+      "Q035",
+      "Q036",
+      "Q039"
+    ],
+    "pass_mark": 60
+  },
+  {
+    "code": "EX003",
+    "title": "Functions Quiz",
+    "subject": "Functions",
+    "duration_min": 12,
+    "question_ids": [
+      "Q041",
+      "Q042",
+      "Q044",
+      "Q047",
+      "Q048",
+      "Q050",
+      "Q052",
+      "Q054"
+    ],
+    "pass_mark": 50
+  },
+  {
+    "code": "EX004",
+    "title": "Data Structures Test",
+    "subject": "Data Structures",
+    "duration_min": 15,
+    "question_ids": [
+      "Q056",
+      "Q058",
+      "Q060",
+      "Q061",
+      "Q064",
+      "Q066",
+      "Q067",
+      "Q068",
+      "Q071",
+      "Q072"
+    ],
+    "pass_mark": 60
+  },
+  {
+    "code": "EX005",
+    "title": "Files and Exceptions Quiz",
+    "subject": "Files & Exceptions",
     "duration_min": 10,
     "question_ids": [
+      "Q076",
+      "Q079",
+      "Q080",
+      "Q082",
+      "Q083",
+      "Q085"
+    ],
+    "pass_mark": 50
+  },
+  {
+    "code": "EX006",
+    "title": "Computer Fundamentals",
+    "subject": "Computer Fundamentals",
+    "duration_min": 12,
+    "question_ids": [
+      "Q086",
+      "Q087",
+      "Q089",
+      "Q092",
+      "Q093",
+      "Q094",
+      "Q097",
+      "Q098"
+    ],
+    "pass_mark": 60
+  },
+  {
+    "code": "EX007",
+    "title": "Midterm Practice",
+    "subject": "Mixed topics",
+    "duration_min": 30,
+    "question_ids": [
       "Q004",
-      "Q003",
-      "Q006",
-      "Q007",
-      "Q005"
+      "Q011",
+      "Q017",
+      "Q025",
+      "Q032",
+      "Q037",
+      "Q045",
+      "Q049",
+      "Q053",
+      "Q057",
+      "Q065",
+      "Q069",
+      "Q073",
+      "Q077",
+      "Q081",
+      "Q084",
+      "Q090",
+      "Q095",
+      "Q099",
+      "Q100"
     ],
     "pass_mark": 60
   }

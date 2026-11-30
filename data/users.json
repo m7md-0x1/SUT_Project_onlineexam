@@ -10,35 +10,5 @@
     "name": "Sara Ahmed",
     "password": "pass123",
     "role": "student"
-  },
-  {
-    "user_id": "s002",
-    "name": "Omar Hassan",
-    "password": "pass123",
-    "role": "student"
-  },
-  {
-    "user_id": "s003",
-    "name": "Nour Khaled",
-    "password": "pass123",
-    "role": "student"
-  },
-  {
-    "user_id": "s004",
-    "name": "Youssef Adel",
-    "password": "pass123",
-    "role": "student"
-  },
-  {
-    "user_id": "s005",
-    "name": "Mariam Tarek",
-    "password": "pass123",
-    "role": "student"
-  },
-  {
-    "user_id": "s006",
-    "name": "Karim Fathy",
-    "password": "pass123",
-    "role": "student"
   }
 ]

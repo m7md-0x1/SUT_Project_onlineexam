@@ -15,10 +15,9 @@ Needs Python 3.8 or newer. Uses only the standard library — nothing to install
 | Role | User ID | Password |
 |---|---|---|
 | Instructor | `admin` | `admin123` |
-| Student (no exams taken yet) | `s001` | `pass123` |
-| Students with past results | `s002` – `s006` | `pass123` |
+| Student | `s001` | `pass123` |
 
-The login screen lists the first two — click one to fill in the boxes.
+The login screen lists both — click one to fill in the boxes.
 
 ## Reset the data
 
@@ -26,8 +25,9 @@ The login screen lists the first two — click one to fill in the boxes.
 python seed_data.py
 ```
 
-Overwrites everything in `data/` with the sample questions, exams and results.
-Run this before a demo so `s001` can take an exam fresh.
+Overwrites everything in `data/` with the samples: the two accounts above,
+100 questions in 6 subjects (40 easy, 34 medium, 26 hard), 7 exams and no
+results. Run this before a demo so `s001` can take an exam fresh.
 
 ## Files
 
