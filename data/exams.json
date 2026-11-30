@@ -1,0 +1,30 @@
+[
+  {
+    "code": "EX001",
+    "title": "Python Basics",
+    "subject": "Python Basics",
+    "duration_min": 10,
+    "question_ids": [
+      "Q007",
+      "Q005",
+      "Q006",
+      "Q003",
+      "Q004"
+    ],
+    "pass_mark": 60
+  },
+  {
+    "code": "EX002",
+    "title": "Python lvl1 test",
+    "subject": "Python Basics",
+    "duration_min": 10,
+    "question_ids": [
+      "Q004",
+      "Q003",
+      "Q006",
+      "Q007",
+      "Q005"
+    ],
+    "pass_mark": 60
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "student_id": "s001",
+    "exam_code": "EX001",
+    "answers": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "score": 9,
+    "total": 10,
+    "percent": 90.0,
+    "status": "PASS",
+    "time_taken_sec": 21,
+    "timestamp": "2026-10-22 19:27"
+  }
+]
